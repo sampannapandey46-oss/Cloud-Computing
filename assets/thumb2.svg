@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <rect width="100%" height="100%" fill="#fff9f1"/>
+  <rect x="28" y="28" width="744" height="464" rx="12" fill="#fff" stroke="#fff1e6"/>
+  <text x="50%" y="50%" fill="#7c3aed" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="36" text-anchor="middle" alignment-baseline="middle">Studio Site — Preview</text>
+</svg>
